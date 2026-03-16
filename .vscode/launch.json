@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-TixoraApplication<tixora>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.tixora.TixoraApplication",
+            "projectName": "tixora",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
