@@ -37,3 +37,5 @@ hs_err_pid*
 
 # NetBeans
 nbproject/
+
+/application.properties
